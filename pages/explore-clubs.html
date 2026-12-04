@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Clubs | ClubJoin</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/club.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ClubJoin</div>
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="explore-clubs.html">Explore Clubs</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+
+    <main class="clubs-page">
+        <section class="clubs-heading">
+            <span class="tagline">FIND YOUR COMMUNITY</span>
+            <h1>Explore College Clubs</h1>
+            <p>Discover your interests, meet new people and find your community.</p>
+        </section>
+
+        <section class="club-controls">
+            <input
+                type="text"
+                id="searchClub"
+                placeholder="Search clubs..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Arts">Arts</option>
+                <option value="Social">Social</option>
+            </select>
+        </section>
+
+        <section class="club-grid" id="clubGrid">
+
+            <article class="club-card" data-category="Technical">
+                <div class="club-icon">💻</div>
+                <h2>Code Club</h2>
+                <p>Learn programming, solve coding challenges and build projects.</p>
+                <span class="club-category">Technical</span>
+                <a href="club-details.html?club=code" class="primary-btn">View Details</a>
+            </article>
+
+            <article class="club-card" data-category="Technical">
+                <div class="club-icon">🤖</div>
+                <h2>AI Club</h2>
+                <p>Explore artificial intelligence, machine learning and innovation.</p>
+                <span class="club-category">Technical</span>
+                <a href="club-details.html?club=ai" class="primary-btn">View Details</a>
+            </article>
+
+            <article class="club-card" data-category="Cultural">
+                <div class="club-icon">🎭</div>
+                <h2>Drama Club</h2>
+                <p>Express yourself through acting, theatre and stage performances.</p>
+                <span class="club-category">Cultural</span>
+                <a href="club-details.html?club=drama" class="primary-btn">View Details</a>
+            </article>
+
+            <article class="club-card" data-category="Sports">
+                <div class="club-icon">⚽</div>
+                <h2>Sports Club</h2>
+                <p>Participate in sports activities, competitions and team events.</p>
+                <span class="club-category">Sports</span>
+                <a href="club-details.html?club=sports" class="primary-btn">View Details</a>
+            </article>
+
+            <article class="club-card" data-category="Arts">
+                <div class="club-icon">🎨</div>
+                <h2>Arts Club</h2>
+                <p>Showcase your creativity through drawing, painting and design.</p>
+                <span class="club-category">Arts</span>
+                <a href="club-details.html?club=arts" class="primary-btn">View Details</a>
+            </article>
+
+            <article class="club-card" data-category="Social">
+                <div class="club-icon">🤝</div>
+                <h2>Social Service Club</h2>
+                <p>Make a positive impact through volunteering and community service.</p>
+                <span class="club-category">Social</span>
+                <a href="club-details.html?club=social" class="primary-btn">View Details</a>
+            </article>
+
+        </section>
+
+        <p id="noClubs" class="no-clubs" style="display:none;">
+            No clubs found. Try another search.
+        </p>
+    </main>
+
+    <footer>
+        <p>© 2026 ClubJoin. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/club.js"></script>
+</body>
+</html>
