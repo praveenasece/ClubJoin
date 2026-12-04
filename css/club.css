@@ -1,0 +1,139 @@
+.clubs-page,
+.club-details-page {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.clubs-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.clubs-heading h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.clubs-heading p {
+    color: #777;
+}
+
+.club-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.club-controls input,
+.club-controls select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.club-controls input {
+    flex: 1;
+}
+
+.club-controls select {
+    min-width: 180px;
+}
+
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.club-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.club-icon {
+    font-size: 42px;
+}
+
+.club-card h2 {
+    color: #49352b;
+    margin: 0;
+}
+
+.club-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.club-category {
+    display: inline-block;
+    background: #f1e6dc;
+    color: #704d3b;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    width: fit-content;
+}
+
+.club-card .primary-btn {
+    text-decoration: none;
+    text-align: center;
+    margin-top: auto;
+}
+
+.no-clubs {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+.club-details-page {
+    max-width: 750px;
+}
+
+.details-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    line-height: 1.7;
+}
+
+.details-card h1 {
+    color: #49352b;
+    margin-bottom: 10px;
+}
+
+.details-card h3 {
+    margin-top: 25px;
+}
+
+.details-card li {
+    margin-bottom: 8px;
+}
+
+.details-card a {
+    display: inline-block;
+    text-decoration: none;
+    margin: 10px 8px 0 0;
+}
+
+@media (max-width: 600px) {
+    .club-controls {
+        flex-direction: column;
+    }
+
+    .club-controls select {
+        width: 100%;
+    }
+
+    .details-card {
+        padding: 22px;
+    }
+}
